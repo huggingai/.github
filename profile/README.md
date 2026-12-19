@@ -18,4 +18,4 @@ What if a pipe could talk back? [Boot Taiji OS in your browser](https://taiji-os
 
 ---
 
-[Taiji OS developer preview](https://github.com/huggingai/taiji-os) · [Taiji Compression source](https://github.com/huggingai/taiji-compression)
+[Taiji OS developer preview](https://github.com/huggingai/taiji-os) · [Taiji Compression source](https://github.com/huggingai/taiji-compression) · [RouteTune source](https://github.com/huggingai/routetune)
