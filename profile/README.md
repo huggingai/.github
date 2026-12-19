@@ -2,9 +2,7 @@
 
 **HuggingAI is an independent lab exploring what one person can create with AI.**
 
-If books, films and operating systems were invented today, what shape would they take?
-
-[Explore our work](https://huggingai.cn/) · [中文官网](https://huggingai.cn/zh/) · [Contact](mailto:huggingaicn@gmail.com)
+[Explore our work](https://huggingai.cn/) · [中文官网](https://huggingai.cn/zh/) · [Public repositories](https://github.com/orgs/huggingai/repositories) · [Contact](mailto:huggingaicn@gmail.com)
 
 ### Intelligence
 
@@ -25,7 +23,3 @@ In [Knowledge Spaces](https://ks.huggingai.cn/?work=image-generation&lang=en), t
 What can we build with less memory, storage and compute?
 
 [Boot Taiji OS in your browser](https://taiji-os.huggingai.cn/#browser) and try a two-way pipe. One tool can ask another for a definition as it reads a line of code. [Taiji Compression](https://taiji-compression.huggingai.cn/#viewer) explores how much of a file you can reconstruct from repeating patterns. [RouteTune](https://routetune.huggingai.cn/) learns when a less expensive model can handle a request.
-
----
-
-[Concurface Case SDK](https://github.com/huggingai/concurface-case-sdk) · [Taiji OS preview](https://github.com/huggingai/taiji-os) · [Taiji OS Python client](https://github.com/huggingai/taiji-os#run-a-command-from-python) · [Taiji Compression source](https://github.com/huggingai/taiji-compression) · [RouteTune source](https://github.com/huggingai/routetune)
